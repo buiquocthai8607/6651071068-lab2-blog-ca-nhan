@@ -16,7 +16,7 @@
     "views": 1840,
     "likes": 142,
     "readingTime": 6,
-    "coverImage": "/covers/cover-1.svg",
+    "coverImage": "/images/post-1.png",
     "coverAlt": "Minh họa giao diện trình soạn thảo mã nguồn React với tông màu xanh ngọc lục bảo"
   },
   {
@@ -36,7 +36,7 @@
     "views": 1520,
     "likes": 118,
     "readingTime": 5,
-    "coverImage": "/covers/cover-5.svg",
+    "coverImage": "/images/post-2.png",
     "coverAlt": "Minh họa cấu trúc dữ liệu và kiểu tĩnh TypeScript trên nền thẻ trắng tối giản"
   },
   {
@@ -56,7 +56,7 @@
     "views": 2150,
     "likes": 195,
     "readingTime": 5,
-    "coverImage": "/covers/cover-4.svg",
+    "coverImage": "/images/post-3.webp",
     "coverAlt": "Minh họa hệ thống bảng màu xanh ngọc lục bảo và bố cục thẻ giao diện"
   },
   {
@@ -76,7 +76,7 @@
     "views": 1340,
     "likes": 97,
     "readingTime": 4,
-    "coverImage": "/covers/cover-2.svg",
+    "coverImage": "/images/post-4.webp",
     "coverAlt": "Minh họa quy trình nhánh Git và kiểm thử tự động"
   },
   {
@@ -116,7 +116,7 @@
     "views": 1410,
     "likes": 106,
     "readingTime": 5,
-    "coverImage": "/covers/cover-1.svg",
+    "coverImage": "/images/post-1.png",
     "coverAlt": "Minh họa điều hướng ứng dụng web một trang với React Router"
   },
   {
@@ -136,7 +136,7 @@
     "views": 1920,
     "likes": 158,
     "readingTime": 6,
-    "coverImage": "/covers/cover-2.svg",
+    "coverImage": "/images/post-4.webp",
     "coverAlt": "Sơ đồ kết nối dịch vụ API giữa máy khách và máy chủ"
   },
   {
@@ -176,7 +176,7 @@
     "views": 1190,
     "likes": 145,
     "readingTime": 4,
-    "coverImage": "/covers/cover-4.svg",
+    "coverImage": "/images/post-3.webp",
     "coverAlt": "Minh họa ghi chú học tập và chia sẻ kiến thức lập trình"
   },
   {
@@ -196,7 +196,7 @@
     "views": 1580,
     "likes": 139,
     "readingTime": 6,
-    "coverImage": "/covers/cover-5.svg",
+    "coverImage": "/images/post-2.png",
     "coverAlt": "Minh họa các thành phần giao diện thân thiện chuẩn WCAG AA"
   },
   {
@@ -236,7 +236,7 @@
     "views": 1760,
     "likes": 147,
     "readingTime": 6,
-    "coverImage": "/covers/cover-2.svg",
+    "coverImage": "/images/post-4.webp",
     "coverAlt": "Minh họa luồng xử lý bất đồng bộ Event Loop trên máy chủ Node.js"
   },
   {
@@ -276,7 +276,7 @@
     "views": 2690,
     "likes": 248,
     "readingTime": 4,
-    "coverImage": "/covers/cover-1.svg",
+    "coverImage": "/images/post-1.png",
     "coverAlt": "Minh họa quy trình triển khai ứng dụng web lên nền tảng đám mây Vercel"
   },
   {
@@ -296,7 +296,7 @@
     "views": 1490,
     "likes": 124,
     "readingTime": 5,
-    "coverImage": "/covers/cover-5.svg",
+    "coverImage": "/images/post-2.png",
     "coverAlt": "Minh họa kiến trúc Context API chia sẻ dữ liệu giữa các component React"
   },
   {
@@ -316,7 +316,7 @@
     "views": 3120,
     "likes": 304,
     "readingTime": 6,
-    "coverImage": "/covers/cover-4.svg",
+    "coverImage": "/images/post-3.webp",
     "coverAlt": "Minh họa hồ sơ năng lực và dự án cá nhân của sinh viên công nghệ thông tin"
   },
   {
@@ -396,7 +396,7 @@
     "views": 1440,
     "likes": 115,
     "readingTime": 5,
-    "coverImage": "/covers/cover-5.svg",
+    "coverImage": "/images/post-2.png",
     "coverAlt": "Minh họa giao diện biểu mẫu nhiều bước kèm thanh tiến trình"
   },
   {
@@ -416,7 +416,7 @@
     "views": 2040,
     "likes": 176,
     "readingTime": 6,
-    "coverImage": "/covers/cover-2.svg",
+    "coverImage": "/images/post-4.webp",
     "coverAlt": "Minh họa đóng gói ứng dụng và cơ sở dữ liệu trong container Docker"
   },
   {
@@ -436,7 +436,7 @@
     "views": 1710,
     "likes": 210,
     "readingTime": 5,
-    "coverImage": "/covers/cover-4.svg",
+    "coverImage": "/images/post-3.webp",
     "coverAlt": "Minh họa cân bằng thời gian học tập và phát triển dự án cá nhân"
   }
 ]
