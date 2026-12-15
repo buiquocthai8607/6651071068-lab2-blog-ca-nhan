@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#064E3B"/>
+  <circle cx="650" cy="90" r="180" fill="#047857" fill-opacity="0.6"/>
+  <circle cx="160" cy="370" r="140" fill="#059669" fill-opacity="0.5"/>
+  <rect x="110" y="95" width="580" height="260" rx="20" fill="#022C22" fill-opacity="0.7" stroke="#34D399" stroke-opacity="0.35" stroke-width="2"/>
+  <circle cx="145" cy="130" r="7" fill="#34D399"/>
+  <circle cx="170" cy="130" r="7" fill="#6EE7B7"/>
+  <circle cx="195" cy="130" r="7" fill="#A7F3D0"/>
+  <rect x="145" y="175" width="220" height="16" rx="8" fill="#10B981"/>
+  <rect x="145" y="210" width="380" height="14" rx="7" fill="#A7F3D0" fill-opacity="0.6"/>
+  <rect x="145" y="242" width="310" height="14" rx="7" fill="#A7F3D0" fill-opacity="0.4"/>
+  <rect x="145" y="274" width="260" height="14" rx="7" fill="#6EE7B7" fill-opacity="0.5"/>
+  <path d="M560 205L595 240L560 275" stroke="#34D399" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M625 205L590 240L625 275" stroke="#6EE7B7" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/>
+</svg>
