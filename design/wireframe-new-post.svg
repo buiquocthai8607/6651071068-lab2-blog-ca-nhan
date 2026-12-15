@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <rect width="1200" height="800" fill="#F8FAFC"/>
+  <text x="200" y="70" font-family="sans-serif" font-size="24" font-weight="bold" fill="#0F172A">Trang Viết bài mới (/new) — Form 3 bước có Validate</text>
+
+  <rect x="200" y="104" width="250" height="64" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="2"/>
+  <text x="220" y="142" font-family="sans-serif" font-size="15" font-weight="bold" fill="#064E3B">Bước 1: Thông tin cơ bản</text>
+
+  <rect x="475" y="104" width="250" height="64" rx="12" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="495" y="142" font-family="sans-serif" font-size="15" fill="#475569">Bước 2: Nội dung &amp; Ảnh bìa</text>
+
+  <rect x="750" y="104" width="250" height="64" rx="12" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="770" y="142" font-family="sans-serif" font-size="15" fill="#475569">Bước 3: Xem lại &amp; Gửi</text>
+
+  <rect x="200" y="196" width="800" height="460" rx="20" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="240" y="246" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0F172A">Tiêu đề bài viết *</text>
+  <rect x="240" y="260" width="720" height="44" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="240" y="324" font-family="sans-serif" font-size="12" fill="#DC2626">Thông báo lỗi inline tiếng Việt (aria-invalid, aria-describedby)</text>
+
+  <text x="240" y="366" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0F172A">Chuyên mục *</text>
+  <rect x="240" y="380" width="720" height="44" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
+
+  <text x="240" y="460" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0F172A">Tags (phân cách dấu phẩy) *</text>
+  <rect x="240" y="474" width="720" height="44" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
+
+  <rect x="240" y="574" width="130" height="42" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="272" y="600" font-family="sans-serif" font-size="14" fill="#334155">← Quay lại</text>
+  <rect x="820" y="574" width="140" height="42" rx="10" fill="#047857"/>
+  <text x="852" y="600" font-family="sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">Tiếp tục →</text>
+</svg>

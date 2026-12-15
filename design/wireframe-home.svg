@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#F8FAFC"/>
+  <rect x="40" y="24" width="1120" height="68" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="64" y="42" width="32" height="32" rx="8" fill="#047857"/>
+  <text x="110" y="64" font-family="sans-serif" font-size="18" font-weight="bold" fill="#0F172A">Nhật Ký Code (Sticky Header)</text>
+  <rect x="780" y="44" width="90" height="28" rx="6" fill="#ECFDF5" stroke="#059669"/>
+  <text x="802" y="63" font-family="sans-serif" font-size="13" fill="#064E3B">Bài viết</text>
+  <rect x="886" y="44" width="96" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="905" y="63" font-family="sans-serif" font-size="13" fill="#334155">Thống kê</text>
+  <rect x="998" y="44" width="132" height="28" rx="6" fill="#047857"/>
+  <text x="1022" y="63" font-family="sans-serif" font-size="13" fill="#FFFFFF">Viết bài mới</text>
+
+  <rect x="40" y="116" width="1120" height="170" rx="20" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="2"/>
+  <text x="72" y="160" font-family="sans-serif" font-size="22" font-weight="bold" fill="#0F172A">Hero: Giới thiệu Blog Cá Nhân (MSSV 6651071068)</text>
+  <rect x="72" y="182" width="540" height="14" rx="7" fill="#CBD5E1"/>
+  <rect x="72" y="206" width="420" height="14" rx="7" fill="#E2E8F0"/>
+  <rect x="72" y="236" width="130" height="34" rx="8" fill="#047857"/>
+  <rect x="216" y="236" width="150" height="34" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+
+  <rect x="40" y="310" width="760" height="40" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="60" y="335" font-family="sans-serif" font-size="13" fill="#475569">Filter pills: [Tất cả] [Frontend] [Backend] [Thuật toán] [Kinh nghiệm] [DevOps]</text>
+  <rect x="840" y="310" width="320" height="40" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="860" y="335" font-family="sans-serif" font-size="13" fill="#64748B">Tìm kiếm (debounce 250ms)...</text>
+
+  <rect x="40" y="376" width="356" height="205" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="56" y="392" width="324" height="96" rx="10" fill="#D1FAE5"/>
+  <rect x="56" y="502" width="260" height="16" rx="6" fill="#0F172A" fill-opacity="0.8"/>
+  <rect x="56" y="528" width="310" height="10" rx="5" fill="#94A3B8"/>
+  <rect x="56" y="552" width="180" height="10" rx="5" fill="#CBD5E1"/>
+
+  <rect x="422" y="376" width="356" height="205" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="438" y="392" width="324" height="96" rx="10" fill="#D1FAE5"/>
+  <rect x="438" y="502" width="260" height="16" rx="6" fill="#0F172A" fill-opacity="0.8"/>
+  <rect x="438" y="528" width="310" height="10" rx="5" fill="#94A3B8"/>
+  <rect x="438" y="552" width="180" height="10" rx="5" fill="#CBD5E1"/>
+
+  <rect x="804" y="376" width="356" height="205" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="820" y="392" width="324" height="96" rx="10" fill="#D1FAE5"/>
+  <rect x="820" y="502" width="260" height="16" rx="6" fill="#0F172A" fill-opacity="0.8"/>
+  <rect x="820" y="528" width="310" height="10" rx="5" fill="#94A3B8"/>
+  <rect x="820" y="552" width="180" height="10" rx="5" fill="#CBD5E1"/>
+
+  <rect x="40" y="600" width="356" height="190" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="422" y="600" width="356" height="190" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="804" y="600" width="356" height="190" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+
+  <rect x="400" y="818" width="400" height="44" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="455" y="845" font-family="sans-serif" font-size="14" font-weight="bold" fill="#047857">← Trước  [1]  [2]  [3]  [4]  Sau →</text>
+</svg>
