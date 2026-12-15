@@ -1,0 +1,442 @@
+[
+  {
+    "id": "react-18-hooks-tu-duy-hien-dai",
+    "title": "Tư duy React 18 với Hooks: Tránh những bẫy re-render phổ biến",
+    "excerpt": "Hiểu rõ cơ chế render của React 18, cách dùng useMemo và useCallback đúng lúc để ứng dụng sinh viên làm vẫn mượt như sản phẩm thực tế.",
+    "content": [
+      "Khi mới chuyển từ HTML/CSS thuần sang React, nhiều bạn sinh viên thường gặp tình trạng component render lại liên tục mà không rõ nguyên nhân. Điều này không chỉ làm chậm giao diện mà còn khiến các hiệu ứng chuyển động bị giật cục.",
+      "Nguyên tắc đầu tiên cần nhớ là state nên đặt ở nơi thấp nhất có thể trong cây component. Nếu chỉ có thanh tìm kiếm cần biết người dùng đang gõ gì, đừng đẩy state đó lên tận App rồi truyền props xuống toàn bộ trang.",
+      "Thay vì vội vàng bọc mọi hàm bằng useCallback hay mọi giá trị bằng useMemo, hãy kiểm tra cấu trúc component trước. Tách phần giao diện tĩnh ra khỏi phần thay đổi thường xuyên thường mang lại hiệu quả cao hơn và code cũng dễ đọc hơn nhiều.",
+      "Trong React 18, batching tự động giúp gộp nhiều lần cập nhật state trong cùng một sự kiện hoặc Promise thành một lần render duy nhất. Nắm vững điều này sẽ giúp bạn tự tin hơn khi xây dựng các form nhiều bước hoặc dashboard thời gian thực."
+    ],
+    "author": "Nguyễn Minh Thái",
+    "date": "2026-12-10T09:30:00.000Z",
+    "category": "Frontend",
+    "tags": ["React", "TypeScript", "Hiệu năng"],
+    "views": 1840,
+    "likes": 142,
+    "readingTime": 6,
+    "coverImage": "/covers/cover-1.svg",
+    "coverAlt": "Minh họa giao diện trình soạn thảo mã nguồn React với tông màu xanh ngọc lục bảo"
+  },
+  {
+    "id": "typescript-strict-mode-cho-nguoi-moi",
+    "title": "Vì sao nên bật strict: true trong TypeScript ngay từ bài lab đầu tiên?",
+    "excerpt": "Bật strict mode có vẻ khắt khe lúc ban đầu, nhưng đó là cách nhanh nhất để phát hiện lỗi null/undefined trước khi nộp bài hoặc triển khai.",
+    "content": [
+      "Nhiều bạn khi mới học TypeScript thường tắt chế độ strict hoặc dùng kiểu any cho qua chuyện để code chạy nhanh. Tuy nhiên, thói quen này làm mất đi giá trị lớn nhất của TypeScript là phát hiện lỗi ngay tại thời điểm biên dịch.",
+      "Khi bật strict: true, trình biên dịch buộc bạn phải kiểm tra các giá trị có thể là null hoặc undefined trước khi truy cập thuộc tính. Nhờ vậy, lỗi kinh điển 'Cannot read properties of undefined' gần như biến mất khỏi ứng dụng.",
+      "Một mẹo nhỏ để làm việc nhẹ nhàng với strict mode là định nghĩa interface rõ ràng cho mọi dữ liệu API hoặc JSON ngay từ đầu. Khi cấu trúc dữ liệu đã chuẩn, IDE sẽ gợi ý chính xác từng trường, giúp bạn gõ nhanh hơn và ít sai chính tả hơn.",
+      "Hãy coi các thông báo lỗi đỏ của TypeScript như một người hướng dẫn khó tính nhưng tận tâm. Sau vài tuần luyện tập, bạn sẽ thấy code của mình sạch sẽ và dễ bảo trì hơn hẳn."
+    ],
+    "author": "Nguyễn Minh Thái",
+    "date": "2026-12-04T14:15:00.000Z",
+    "category": "Frontend",
+    "tags": ["TypeScript", "Clean Code", "React"],
+    "views": 1520,
+    "likes": 118,
+    "readingTime": 5,
+    "coverImage": "/covers/cover-5.svg",
+    "coverAlt": "Minh họa cấu trúc dữ liệu và kiểu tĩnh TypeScript trên nền thẻ trắng tối giản"
+  },
+  {
+    "id": "tailwind-css-thiet-ke-he-thong-mau",
+    "title": "Xây dựng bảng màu nhất quán và đạt chuẩn tương phản AA với Tailwind CSS",
+    "excerpt": "Cách khai báo palette màu thương hiệu trong tailwind.config.js và chọn sắc độ phù hợp để chữ nhỏ vẫn sắc nét, dễ đọc trên mọi màn hình.",
+    "content": [
+      "Một sai lầm phổ biến khi thiết kế giao diện web là dùng cùng một mã màu tươi cho cả nền nút lẫn chữ nhỏ. Ví dụ, chữ trắng trên nền xanh ngọc #059669 trông khá bắt mắt nhưng tỷ lệ tương phản chỉ khoảng 3.7:1, chưa đạt chuẩn WCAG AA cho văn bản thường.",
+      "Giải pháp rất đơn giản: khai báo dải màu từ 50 đến 900 trong tailwind.config.js. Dùng sắc độ đậm như 700 hoặc 800 làm nền cho nút bấm chứa chữ trắng, còn sắc độ 50 hoặc 100 làm nền cho thẻ thông báo hoặc badge đi kèm chữ đậm 800.",
+      "Bên cạnh màu chủ đạo, việc chọn nền trung tính như slate-50 hay stone-50 giúp nội dung bài viết có độ nghỉ mắt tốt. Người đọc blog công nghệ thường đọc nhiều đoạn văn dài, vì vậy sự dịu mắt luôn quan trọng hơn hiệu ứng sặc sỡ.",
+      "Khi đã có quy ước màu sắc rõ ràng, tốc độ dựng giao diện với Tailwind tăng lên đáng kể mà vẫn giữ được tính đồng bộ trên toàn bộ các trang."
+    ],
+    "author": "Trần Thảo Vy",
+    "date": "2026-11-26T08:00:00.000Z",
+    "category": "Frontend",
+    "tags": ["Tailwind CSS", "UI/UX", "Accessibility"],
+    "views": 2150,
+    "likes": 195,
+    "readingTime": 5,
+    "coverImage": "/covers/cover-4.svg",
+    "coverAlt": "Minh họa hệ thống bảng màu xanh ngọc lục bảo và bố cục thẻ giao diện"
+  },
+  {
+    "id": "git-workflow-cho-sinh-vien-lam-lab",
+    "title": "Quy trình Git gọn gàng cho sinh viên: Commit nhỏ, rõ ràng và không mất bài",
+    "excerpt": "Đừng đợi làm xong cả đồ án mới commit một lần. Chia nhỏ công việc theo từng mốc giúp bạn dễ quay lại khi gặp sự cố.",
+    "content": [
+      "Chắc hẳn ai trong chúng ta cũng từng có lần sửa một đoạn code rồi làm hỏng cả trang web, nhưng lại không dám hoàn tác vì đã viết quá nhiều thứ chưa lưu lại. Đó là lý do bạn cần rèn thói quen commit thường xuyên.",
+      "Mỗi commit chỉ nên giải quyết một việc cụ thể: tạo cấu hình router, hoàn thiện thẻ bài viết, hay thêm kiểm tra dữ liệu cho form. Thông điệp commit ngắn gọn kèm mốc thời gian giúp giảng viên và chính bạn theo dõi tiến độ dễ dàng.",
+      "Trước khi đẩy code lên kho lưu trữ từ xa, hãy tập thói quen chạy kiểm tra TypeScript, ESLint và bộ test đơn vị. Chỉ mất vài giây nhưng giúp tránh được việc đẩy code lỗi lên nhánh chính.",
+      "Ngoài ra, hãy tạo file .gitignore chuẩn ngay khi khởi tạo dự án để không vô tình đưa thư mục node_modules hay các biến môi trường nhạy cảm vào lịch sử Git."
+    ],
+    "author": "Nguyễn Minh Thái",
+    "date": "2026-11-18T19:45:00.000Z",
+    "category": "Công cụ & DevOps",
+    "tags": ["Git", "Quy trình", "Sinh viên IT"],
+    "views": 1340,
+    "likes": 97,
+    "readingTime": 4,
+    "coverImage": "/covers/cover-2.svg",
+    "coverAlt": "Minh họa quy trình nhánh Git và kiểm thử tự động"
+  },
+  {
+    "id": "thuat-toan-hai-con-tro-trong-phong-van",
+    "title": "Làm chủ kỹ thuật Hai Con Trỏ (Two Pointers) qua 3 bài toán kinh điển",
+    "excerpt": "Giảm độ phức tạp từ O(n²) xuống O(n) chỉ với hai biến chỉ số. Kỹ thuật đơn giản nhưng xuất hiện dày đặc trong các kỳ thi lập trình.",
+    "content": [
+      "Khi đối mặt với bài toán tìm cặp phần tử trong mảng đã sắp xếp thỏa mãn một tổng cho trước, cách tiếp cận hai vòng lặp lồng nhau dễ dàng cho kết quả đúng nhưng lại tốn thời gian O(n²). Với mảng hàng trăm nghìn phần tử, cách này chắc chắn bị quá thời gian.",
+      "Kỹ thuật hai con trỏ đặt một chỉ số ở đầu mảng và một chỉ số ở cuối mảng. Tùy thuộc vào tổng hiện tại lớn hơn hay nhỏ hơn mục tiêu, ta chỉ dịch chuyển một trong hai con trỏ vào giữa. Mỗi phần tử chỉ được duyệt qua tối đa một lần.",
+      "Không chỉ áp dụng cho mảng số, hai con trỏ còn cực kỳ hữu ích khi kiểm tra chuỗi đối xứng, loại bỏ phần tử trùng lặp tại chỗ hoặc gộp hai danh sách đã sắp xếp.",
+      "Để thành thạo kỹ thuật này, bạn hãy tự vẽ mảng ra giấy và mô phỏng từng bước di chuyển của hai chỉ số trước khi gõ dòng code đầu tiên."
+    ],
+    "author": "Lê Hoàng Nam",
+    "date": "2026-11-05T10:20:00.000Z",
+    "category": "Thuật toán",
+    "tags": ["Thuật toán", "Cấu trúc dữ liệu", "Phỏng vấn"],
+    "views": 1680,
+    "likes": 134,
+    "readingTime": 7,
+    "coverImage": "/covers/cover-6.svg",
+    "coverAlt": "Biểu tượng lập trình và thuật toán với hình khối tối giản màu xanh ngọc"
+  },
+  {
+    "id": "react-router-v6-spa-va-seo",
+    "title": "Điều hướng SPA mượt mà với React Router v6 và đồng bộ URL Search Params",
+    "excerpt": "Sử dụng useSearchParams để lưu trạng thái phân trang ngay trên thanh địa chỉ, giúp người dùng tải lại trang hoặc chia sẻ link không bị mất vị trí.",
+    "content": [
+      "Một trong những điểm trừ của nhiều trang web một trang (SPA) là khi người dùng đang xem trang 3 của danh sách bài viết mà bấm F5, trang web lại quay về trang 1. Điều này gây khó chịu không nhỏ cho trải nghiệm đọc.",
+      "Hook useSearchParams trong React Router v6 giải quyết triệt để vấn đề này. Thay vì chỉ lưu số trang hiện tại trong useState, bạn đọc và ghi trực tiếp tham số ?page=3 lên URL.",
+      "Khi kết hợp với thẻ Link cho mọi liên kết nội bộ, trình duyệt không phải tải lại toàn bộ tài liệu HTML mà vẫn giữ được lịch sử duyệt web chuẩn xác khi người dùng nhấn nút Back.",
+      "Đừng quên cấu hình rewrite trên Vercel hoặc Netlify để mọi đường dẫn con như /item/123 hay /stats đều trỏ về index.html khi người dùng truy cập trực tiếp từ thanh địa chỉ."
+    ],
+    "author": "Nguyễn Minh Thái",
+    "date": "2026-10-28T16:10:00.000Z",
+    "category": "Frontend",
+    "tags": ["React", "Routing", "UI/UX"],
+    "views": 1410,
+    "likes": 106,
+    "readingTime": 5,
+    "coverImage": "/covers/cover-1.svg",
+    "coverAlt": "Minh họa điều hướng ứng dụng web một trang với React Router"
+  },
+  {
+    "id": "thiet-ke-rest-api-chuan-cho-do-an",
+    "title": "5 nguyên tắc thiết kế REST API dễ hiểu cho đồ án môn học",
+    "excerpt": "Đặt tên endpoint theo danh từ, trả về mã trạng thái HTTP đúng ngữ nghĩa và thống nhất cấu trúc phản hồi lỗi giúp frontend và backend phối hợp ăn ý.",
+    "content": [
+      "Khi làm đồ án nhóm, sự lúng túng giữa người viết backend và người viết frontend thường bắt nguồn từ việc API không thống nhất. Mỗi endpoint trả về một kiểu cấu trúc dữ liệu khác nhau khiến phía giao diện phải viết nhiều đoạn xử lý rườm rà.",
+      "Hãy bắt đầu bằng việc đặt tên đường dẫn theo danh từ số nhiều như /api/posts hoặc /api/categories, kết hợp các phương thức GET, POST, PUT, DELETE thay vì nhét động từ vào URL.",
+      "Mã trạng thái HTTP cũng cần được dùng đúng chỗ: 200 khi lấy dữ liệu thành công, 201 khi tạo mới tài nguyên, 400 khi dữ liệu gửi lên sai định dạng và 404 khi không tìm thấy bản ghi.",
+      "Cuối cùng, hãy viết một tài liệu ngắn hoặc bộ mẫu request bằng Postman/Thunder Client để cả nhóm có thể kiểm thử độc lập trước khi ghép nối."
+    ],
+    "author": "Phạm Quốc Bảo",
+    "date": "2026-10-15T11:00:00.000Z",
+    "category": "Backend",
+    "tags": ["API", "Backend", "Đồ án"],
+    "views": 1920,
+    "likes": 158,
+    "readingTime": 6,
+    "coverImage": "/covers/cover-2.svg",
+    "coverAlt": "Sơ đồ kết nối dịch vụ API giữa máy khách và máy chủ"
+  },
+  {
+    "id": "toi-uu-lighthouse-tren-thiet-bi-di-dong",
+    "title": "Cách đưa điểm Lighthouse Mobile lên trên 90 chỉ với vài điều chỉnh nhỏ",
+    "excerpt": "Code splitting bằng React.lazy, dùng font-display: swap và tối ưu ảnh vector giúp ứng dụng React tải nhanh ngay cả trên mạng 3G.",
+    "content": [
+      "Nhiều ứng dụng React chạy rất nhanh trên máy tính cá nhân nhưng lại đạt điểm Performance thấp khi đo bằng Lighthouse Mobile. Nguyên nhân lớn nhất là gói JavaScript ban đầu quá nặng vì nhồi nhét cả thư viện biểu đồ vào trang chủ.",
+      "Bằng cách dùng React.lazy và Suspense cho trang thống kê chứa Recharts, trình duyệt chỉ tải mã biểu đồ khi người dùng thực sự nhấn vào mục Thống kê. Dung lượng tải ban đầu giảm đi đáng kể.",
+      "Với font chữ Google Fonts, luôn kèm tham số display=swap để văn bản hiển thị ngay bằng font hệ thống trong lúc chờ font đẹp tải xong, tránh hiện tượng trang trắng chữ tàng hình.",
+      "Ngoài ra, sử dụng ảnh SVG gọn nhẹ và thêm thuộc tính loading='lazy' cho các thẻ ảnh nằm phía dưới màn hình sẽ giúp cải thiện chỉ số LCP và CLS rất hiệu quả."
+    ],
+    "author": "Nguyễn Minh Thái",
+    "date": "2026-10-03T09:00:00.000Z",
+    "category": "Frontend",
+    "tags": ["Hiệu năng", "Lighthouse", "React"],
+    "views": 2430,
+    "likes": 221,
+    "readingTime": 6,
+    "coverImage": "/covers/cover-3.svg",
+    "coverAlt": "Biểu đồ minh họa cải thiện điểm hiệu năng Lighthouse trên di động"
+  },
+  {
+    "id": "bi-quyet-ghi-chep-kien-thuc-bang-blog",
+    "title": "Phương pháp học lập trình chủ động: Viết lại những gì bạn vừa debug",
+    "excerpt": "Ghi chép lại lỗi mình vừa sửa không chỉ giúp nhớ lâu hơn mà còn dần tạo thành một kho tài liệu cá nhân cực kỳ giá trị khi đi thực tập.",
+    "content": [
+      "Sinh viên ngành công nghệ thường đọc rất nhiều tài liệu và xem hàng giờ video hướng dẫn, nhưng đến khi tự tay làm lại quên mất cách xử lý một lỗi quen thuộc. Viết blog cá nhân chính là cách chuyển từ học thụ động sang học chủ động.",
+      "Bạn không cần phải viết những bài hàn lâm dài hàng nghìn chữ. Chỉ cần ghi lại một vấn đề nhỏ bạn mất hai tiếng để tìm ra nguyên nhân, kèm đoạn code minh họa trước và sau khi sửa.",
+      "Khi phải giải thích lại một khái niệm bằng ngôn từ dễ hiểu cho người khác đọc, bạn sẽ tự nhận ra những chỗ mình còn hiểu mơ hồ để tìm hiểu sâu hơn.",
+      "Sau một học kỳ, nhìn lại bộ sưu tập 20 bài viết của chính mình, bạn sẽ bất ngờ về lượng kiến thức đã tích lũy được."
+    ],
+    "author": "Trần Thảo Vy",
+    "date": "2026-09-21T20:15:00.000Z",
+    "category": "Kinh nghiệm học tập",
+    "tags": ["Sinh viên IT", "Kỹ năng mềm", "Tự học"],
+    "views": 1190,
+    "likes": 145,
+    "readingTime": 4,
+    "coverImage": "/covers/cover-4.svg",
+    "coverAlt": "Minh họa ghi chú học tập và chia sẻ kiến thức lập trình"
+  },
+  {
+    "id": "accessibility-wcag-aa-khong-kho",
+    "title": "Accessibility (WCAG AA) cho người mới: Những điều nhỏ tạo nên web tử tế",
+    "excerpt": "Từ skip link, thẻ HTML ngữ nghĩa đến thuộc tính aria-describedby cho thông báo lỗi form — tất cả đều giúp trang web thân thiện với mọi người dùng.",
+    "content": [
+      "Khả năng tiếp cận (Accessibility) thường bị sinh viên bỏ qua vì nghĩ rằng chỉ dành cho các dự án lớn. Thực tế, một trang web đạt chuẩn tiếp cận tốt cũng đồng thời mang lại trải nghiệm bàn phím mượt mà hơn cho tất cả mọi người.",
+      "Hãy bắt đầu bằng việc dùng đúng thẻ HTML ngữ nghĩa: header cho phần đầu, nav cho thanh điều hướng, main cho nội dung chính và footer cho chân trang. Đảm bảo mỗi trang chỉ có duy nhất một thẻ h1.",
+      "Với các biểu mẫu nhập liệu, khi có lỗi xảy ra, hãy gắn thuộc tính aria-invalid='true' và liên kết thông báo lỗi bằng aria-describedby. Nhờ đó, trình đọc màn hình sẽ đọc chính xác lỗi ngay tại ô đang nhập.",
+      "Đừng quên kiểm tra toàn bộ trang web chỉ bằng phím Tab và Enter. Nếu bạn có thể điều hướng mọi nút bấm mà không cần chạm chuột và luôn thấy rõ vòng focus, bạn đã đi được 80% chặng đường rồi."
+    ],
+    "author": "Nguyễn Minh Thái",
+    "date": "2026-09-09T13:40:00.000Z",
+    "category": "Frontend",
+    "tags": ["Accessibility", "HTML", "UI/UX"],
+    "views": 1580,
+    "likes": 139,
+    "readingTime": 6,
+    "coverImage": "/covers/cover-5.svg",
+    "coverAlt": "Minh họa các thành phần giao diện thân thiện chuẩn WCAG AA"
+  },
+  {
+    "id": "vitest-va-testing-library-co-ban",
+    "title": "Viết Unit Test với Vitest: Tự tin sửa code mà không sợ hỏng tính năng cũ",
+    "excerpt": "Làm quen với Vitest, fake timers cho hàm debounce và cách kiểm thử các hàm tiện ích xử lý chuỗi, tiền tệ trong dự án Vite.",
+    "content": [
+      "Nhiều bạn e ngại viết test vì cảm giác phải gõ thêm code cho những thứ đã chạy được rồi. Nhưng khi dự án lớn dần, việc kiểm tra thủ công toàn bộ các hàm sau mỗi lần chỉnh sửa là bất khả thi.",
+      "Vitest tích hợp sẵn với cấu hình của Vite nên chạy cực nhanh. Chỉ cần đặt môi trường jsdom trong vite.config.ts là bạn đã có thể kiểm thử cả các hàm tiện ích lẫn component React.",
+      "Đối với các hàm liên quan đến thời gian như debounce, việc chờ đợi theo thời gian thực sẽ làm bộ test chạy chậm. Thay vào đó, vi.useFakeTimers() cho phép tua nhanh đồng hồ chỉ trong tích tắc để kiểm tra xem hàm có thực sự chỉ chạy một lần hay không.",
+      "Bắt đầu từ những hàm thuần túy như định dạng tiền tệ hay kiểm tra email là cách nhẹ nhàng nhất để xây dựng thói quen kiểm thử chuyên nghiệp."
+    ],
+    "author": "Lê Hoàng Nam",
+    "date": "2026-08-27T15:30:00.000Z",
+    "category": "Công cụ & DevOps",
+    "tags": ["Testing", "Vitest", "TypeScript"],
+    "views": 1120,
+    "likes": 88,
+    "readingTime": 5,
+    "coverImage": "/covers/cover-6.svg",
+    "coverAlt": "Minh họa kiểm thử tự động với Vitest trong môi trường TypeScript"
+  },
+  {
+    "id": "node-js-va-xu-ly-bat-dong-bo",
+    "title": "Hiểu đúng Event Loop trong Node.js để không bị 'đứng' server",
+    "excerpt": "Phân biệt tác vụ I/O bất đồng bộ và tác vụ nặng CPU, lý do vì sao không nên dùng các hàm đồng bộ Sync trong API thực tế.",
+    "content": [
+      "Node.js nổi tiếng với khả năng xử lý hàng nghìn kết nối đồng thời nhờ mô hình đơn luồng hướng sự kiện. Tuy nhiên, chính đặc điểm đơn luồng này lại trở thành điểm yếu nếu lập trình viên vô tình chặn Event Loop.",
+      "Các tác vụ đọc file, truy vấn cơ sở dữ liệu hay gọi API ngoài nên luôn sử dụng phiên bản bất đồng bộ với async/await hoặc Promise. Khi đó, luồng chính được giải phóng để phục vụ các yêu cầu khác trong lúc chờ kết quả.",
+      "Ngược lại, những phép tính nặng như mã hóa mật khẩu hàng loạt hoặc xử lý ảnh lớn nếu chạy trực tiếp trên luồng chính sẽ khiến toàn bộ người dùng khác phải chờ đợi.",
+      "Hiểu rõ ranh giới này giúp bạn thiết kế hệ thống backend ổn định hơn ngay cả khi triển khai trên những gói máy chủ miễn phí dành cho sinh viên."
+    ],
+    "author": "Phạm Quốc Bảo",
+    "date": "2026-08-14T10:00:00.000Z",
+    "category": "Backend",
+    "tags": ["Node.js", "Backend", "Hiệu năng"],
+    "views": 1760,
+    "likes": 147,
+    "readingTime": 6,
+    "coverImage": "/covers/cover-2.svg",
+    "coverAlt": "Minh họa luồng xử lý bất đồng bộ Event Loop trên máy chủ Node.js"
+  },
+  {
+    "id": "tim-kiem-nhi-phan-va-ung-dung",
+    "title": "Tìm kiếm nhị phân không chỉ dùng để tìm một số trong mảng",
+    "excerpt": "Mở rộng tư duy Binary Search on Answer để giải quyết các bài toán tối ưu hóa giá trị nhỏ nhất hoặc lớn nhất một cách gọn gàng.",
+    "content": [
+      "Hầu hết sinh viên đều biết tìm kiếm nhị phân giúp tìm một phần tử trong mảng đã sắp xếp với thời gian O(log n). Nhưng sức mạnh thực sự của thuật toán này nằm ở việc tìm kiếm trên tập kết quả.",
+      "Bất cứ khi nào một bài toán có tính đơn điệu — tức là nếu giá trị X thỏa mãn điều kiện thì mọi giá trị lớn hơn X cũng thỏa mãn — bạn đều có thể áp dụng tìm kiếm nhị phân để tìm ra ngưỡng tối ưu.",
+      "Ví dụ điển hình là bài toán phân chia công việc vào các ngày sao cho khối lượng mỗi ngày nhỏ nhất có thể. Thay vì thử từng đáp án một, ta chặt đôi khoảng giá trị và kiểm tra tính khả thi.",
+      "Khi viết tìm kiếm nhị phân, hãy chú ý điều kiện dừng và cách cập nhật biến mid để tránh vòng lặp vô tận ở các trường hợp biên."
+    ],
+    "author": "Lê Hoàng Nam",
+    "date": "2026-08-02T08:45:00.000Z",
+    "category": "Thuật toán",
+    "tags": ["Thuật toán", "Cấu trúc dữ liệu", "Tư duy"],
+    "views": 980,
+    "likes": 79,
+    "readingTime": 5,
+    "coverImage": "/covers/cover-6.svg",
+    "coverAlt": "Minh họa chia đôi không gian tìm kiếm trong thuật toán nhị phân"
+  },
+  {
+    "id": "deploy-react-len-vercel-chuan-chinh",
+    "title": "Triển khai ứng dụng React + Vite lên Vercel trong 3 phút (và sửa lỗi 404 khi F5)",
+    "excerpt": "Hướng dẫn cấu hình vercel.json để xử lý SPA routing đúng cách, giúp mọi đường dẫn con hoạt động trơn tru trên môi trường thật.",
+    "content": [
+      "Sau khi hoàn thiện bài lab trên máy cá nhân, bước triển khai lên Vercel giúp bạn có đường dẫn trực tuyến để gửi giảng viên chấm điểm hoặc đưa vào hồ sơ xin thực tập.",
+      "Một lỗi kinh điển mà hầu như ai cũng gặp lần đầu là trang chủ chạy bình thường, nhưng khi vào /stats hoặc /item/1 rồi bấm tải lại trang thì nhận về lỗi 404 NOT_FOUND của Vercel.",
+      "Nguyên nhân là máy chủ tĩnh tìm file vật lý tên stats trên ổ đĩa nhưng không thấy. Giải pháp cực kỳ gọn: tạo file vercel.json ở thư mục gốc với quy tắc rewrite mọi đường dẫn về /index.html.",
+      "Chỉ với 6 dòng JSON cấu hình, React Router sẽ tiếp quản toàn bộ việc điều hướng mượt mà như khi chạy trên localhost."
+    ],
+    "author": "Nguyễn Minh Thái",
+    "date": "2026-07-19T17:20:00.000Z",
+    "category": "Công cụ & DevOps",
+    "tags": ["Vercel", "Routing", "Đồ án"],
+    "views": 2690,
+    "likes": 248,
+    "readingTime": 4,
+    "coverImage": "/covers/cover-1.svg",
+    "coverAlt": "Minh họa quy trình triển khai ứng dụng web lên nền tảng đám mây Vercel"
+  },
+  {
+    "id": "quan-ly-state-voi-context-api",
+    "title": "Khi nào nên dùng Context API thay cho Redux hay Zustand?",
+    "excerpt": "Với các ứng dụng vừa và nhỏ như blog cá nhân, bảng điều khiển hay form nhiều bước, Context API kết hợp useReducer đã quá đủ mạnh và nhẹ nhàng.",
+    "content": [
+      "Xu hướng cài ngay một thư viện quản lý state lớn ngay khi vừa tạo dự án thường khiến cấu trúc thư mục trở nên cồng kềnh không cần thiết. Thực tế, React đã cung cấp sẵn Context API và useReducer rất hiệu quả.",
+      "Với những dữ liệu ít thay đổi dồn dập như danh sách bài viết, thông tin chủ đề giao diện hay trạng thái thông báo Toast, Context API giúp chia sẻ dữ liệu xuyên suốt các cấp component mà không cần truyền props lòng vòng.",
+      "Để giữ code gọn gàng, hãy tách riêng Provider và tạo một custom hook như usePosts() kèm kiểm tra lỗi nếu hook bị gọi ngoài Provider. Cách viết này vừa an toàn kiểu TypeScript vừa dễ dùng ở mọi trang.",
+      "Kết hợp đồng bộ dữ liệu mới vào localStorage bên trong Context giúp ứng dụng của bạn lưu giữ được bài viết người dùng vừa tạo ngay cả sau khi đóng trình duyệt."
+    ],
+    "author": "Nguyễn Minh Thái",
+    "date": "2026-07-06T11:10:00.000Z",
+    "category": "Frontend",
+    "tags": ["React", "Clean Code", "TypeScript"],
+    "views": 1490,
+    "likes": 124,
+    "readingTime": 5,
+    "coverImage": "/covers/cover-5.svg",
+    "coverAlt": "Minh họa kiến trúc Context API chia sẻ dữ liệu giữa các component React"
+  },
+  {
+    "id": "chuan-bi-cv-thuc-tap-nganh-it",
+    "title": "Sinh viên năm 3 chuẩn bị CV thực tập Frontend: Đừng chỉ liệt kê tên công nghệ",
+    "excerpt": "Nhà tuyển dụng quan tâm bạn đã giải quyết vấn đề gì trong dự án cá nhân hơn là danh sách dài các từ khóa bạn từng nghe qua.",
+    "content": [
+      "Khi viết CV đầu tiên đi xin thực tập, nhiều bạn sinh viên cố gắng nhồi nhét hàng chục công nghệ từ HTML, CSS, JavaScript đến Docker, Kubernetes dù mới chỉ làm theo một video hướng dẫn ngắn.",
+      "Thay vào đó, hãy chọn 2 đến 3 dự án bạn tự tay xây dựng tốt nhất, đính kèm link demo trực tuyến và kho GitHub sạch sẽ. Mô tả ngắn gọn bài toán, giải pháp kỹ thuật bạn chọn và kết quả đo lường được.",
+      "Ví dụ, thay vì chỉ viết 'Làm web blog bằng React', hãy viết 'Xây dựng ứng dụng blog với React 18, TypeScript strict, biểu đồ Recharts và tối ưu điểm Lighthouse Mobile đạt trên 90'.",
+      "Sự trung thực, rõ ràng và tinh thần cầu thị trong từng dòng mô tả luôn tạo thiện cảm lớn với các anh chị kỹ sư phỏng vấn."
+    ],
+    "author": "Trần Thảo Vy",
+    "date": "2026-06-22T09:05:00.000Z",
+    "category": "Kinh nghiệm học tập",
+    "tags": ["Sinh viên IT", "Phỏng vấn", "Kỹ năng mềm"],
+    "views": 3120,
+    "likes": 304,
+    "readingTime": 6,
+    "coverImage": "/covers/cover-4.svg",
+    "coverAlt": "Minh họa hồ sơ năng lực và dự án cá nhân của sinh viên công nghệ thông tin"
+  },
+  {
+    "id": "postgresql-index-giai-thich-don-gian",
+    "title": "Giải thích Index trong PostgreSQL bằng ví dụ mục lục sách",
+    "excerpt": "Vì sao câu lệnh SELECT chạy mất 3 giây bỗng xuống còn 5 mili-giây khi thêm đúng một chỉ mục, và khi nào không nên lạm dụng Index.",
+    "content": [
+      "Hãy tưởng tượng bạn cần tìm một thuật ngữ trong cuốn giáo trình dày 500 trang nhưng cuốn sách lại không có mục lục. Cách duy nhất là lật từng trang từ đầu đến cuối — đó chính là Sequential Scan trong cơ sở dữ liệu.",
+      "Index hoạt động giống như trang mục lục ở cuối sách: nó lưu giá trị cột đã sắp xếp kèm con trỏ trỏ thẳng tới vị trí dòng dữ liệu thật. Nhờ cấu trúc cây B-Tree, hệ quản trị tìm ra bản ghi chỉ trong vài bước.",
+      "Tuy nhiên, đánh index cho mọi cột lại là con dao hai lưỡi. Mỗi khi bạn thêm, sửa hoặc xóa dữ liệu, hệ thống đều phải cập nhật lại toàn bộ các mục lục đi kèm, làm chậm thao tác ghi và tốn thêm dung lượng lưu trữ.",
+      "Hãy ưu tiên tạo index cho khóa ngoại, cột dùng để tìm kiếm thường xuyên hoặc cột sắp xếp theo thời gian."
+    ],
+    "author": "Phạm Quốc Bảo",
+    "date": "2026-06-10T14:50:00.000Z",
+    "category": "Backend",
+    "tags": ["Database", "Backend", "Hiệu năng"],
+    "views": 1270,
+    "likes": 102,
+    "readingTime": 5,
+    "coverImage": "/covers/cover-3.svg",
+    "coverAlt": "Biểu đồ so sánh tốc độ truy vấn cơ sở dữ liệu trước và sau khi đánh Index"
+  },
+  {
+    "id": "su-dung-recharts-responsive-dep",
+    "title": "Vẽ biểu đồ thống kê đẹp và responsive với Recharts trong React",
+    "excerpt": "Mẹo dùng ResponsiveContainer, tùy chỉnh Tooltip tiếng Việt và chọn bảng màu Emerald hài hòa cho trang phân tích dữ liệu.",
+    "content": [
+      "Recharts là lựa chọn tuyệt vời cho các dự án React vì cú pháp khai báo dạng component rất tự nhiên. Tuy nhiên, nếu đặt kích thước cố định bằng pixel, biểu đồ sẽ bị tràn ngang trên màn hình điện thoại.",
+      "Luôn bọc biểu đồ bên trong ResponsiveContainer với width='100%' và một chiều cao cố định như height={300}. Nhờ đó, biểu đồ tự động co giãn theo từng khung lưới từ mobile đến desktop.",
+      "Để tăng tính chuyên nghiệp cho giao diện tiếng Việt, bạn nên tùy chỉnh lại nhãn hiển thị trong Tooltip và Legend, đồng thời dùng các sắc độ xanh ngọc từ đậm đến nhạt để các cột hoặc lát cắt dễ phân biệt.",
+      "Đừng quên cung cấp tiêu đề rõ ràng và tóm tắt số liệu bằng văn bản bên cạnh để người dùng dùng trình đọc màn hình vẫn nắm bắt được thông tin chính."
+    ],
+    "author": "Nguyễn Minh Thái",
+    "date": "2026-05-28T16:40:00.000Z",
+    "category": "Frontend",
+    "tags": ["React", "UI/UX", "Biểu đồ"],
+    "views": 1630,
+    "likes": 131,
+    "readingTime": 5,
+    "coverImage": "/covers/cover-3.svg",
+    "coverAlt": "Minh họa các loại biểu đồ cột, đường và tròn trong trang thống kê"
+  },
+  {
+    "id": "quy-hoach-dong-khong-dang-so",
+    "title": "Quy hoạch động (Dynamic Programming) không đáng sợ nếu bắt đầu từ bài toán cầu thang",
+    "excerpt": "Hiểu bản chất chia bài toán lớn thành bài toán con gối nhau và lưu kết quả trung gian để tránh tính đi tính lại.",
+    "content": [
+      "Nhiều bạn nghe đến cụm từ Quy hoạch động là thấy ngợp vì công thức truy hồi trông có vẻ trừu tượng. Thực chất, ý tưởng cốt lõi của nó cực kỳ gần gũi: đừng làm lại những việc mình đã tính xong rồi.",
+      "Xét bài toán leo cầu thang: mỗi bước bạn có thể bước 1 hoặc 2 bậc, hỏi có bao nhiêu cách để lên bậc thứ N. Để đứng ở bậc thứ N, bạn chỉ có thể đi từ bậc N-1 hoặc bậc N-2 lên.",
+      "Như vậy, số cách lên bậc N bằng tổng số cách lên hai bậc liền trước đó. Chỉ cần lưu kết quả hai bước trước trong hai biến đơn giản, bạn đã giải xong bài toán với thời gian O(n) và bộ nhớ O(1).",
+      "Khi đã quen với tư duy chuyển trạng thái từ bài toán nhỏ lên bài toán lớn, bạn sẽ thấy các bài toán ba lô hay dãy con tăng dài nhất trở nên dễ tiếp cận hơn rất nhiều."
+    ],
+    "author": "Lê Hoàng Nam",
+    "date": "2026-05-14T10:30:00.000Z",
+    "category": "Thuật toán",
+    "tags": ["Thuật toán", "Tư duy", "Cấu trúc dữ liệu"],
+    "views": 1890,
+    "likes": 167,
+    "readingTime": 7,
+    "coverImage": "/covers/cover-6.svg",
+    "coverAlt": "Minh họa các bước chuyển trạng thái trong thuật toán quy hoạch động"
+  },
+  {
+    "id": "thiet-ke-form-nhieu-buoc-than-thien",
+    "title": "Thiết kế Form nhiều bước (Multi-step Form) mượt mà và không làm mất dữ liệu",
+    "excerpt": "Tách biểu mẫu dài thành 3 bước rõ ràng với thanh tiến trình, kiểm tra hợp lệ từng bước và giữ nguyên nội dung khi người dùng quay lại.",
+    "content": [
+      "Một biểu mẫu có quá nhiều ô nhập liệu xuất hiện cùng lúc dễ khiến người dùng cảm thấy choáng ngợp và bỏ dở giữa chừng. Chia form thành 3 bước ngắn gọn là giải pháp UX được áp dụng rộng rãi.",
+      "Khi thiết kế multi-step form trong React, điểm mấu chốt là lưu toàn bộ dữ liệu nháp ở component cha thay vì lưu cục bộ trong từng bước. Nhờ vậy, khi người dùng quay lại bước 1 để sửa tiêu đề, nội dung ở bước 2 vẫn được giữ nguyên vẹn.",
+      "Mỗi lần bấm Tiếp tục, ứng dụng cần kiểm tra hợp lệ các trường thuộc bước hiện tại. Nếu có lỗi, hiển thị thông báo tiếng Việt cụ thể ngay dưới ô nhập kèm thuộc tính aria-invalid để hỗ trợ người dùng sửa nhanh.",
+      "Bước cuối cùng nên là màn hình xem lại toàn bộ thông tin trước khi xác nhận gửi, tạo cảm giác an tâm và chuyên nghiệp."
+    ],
+    "author": "Nguyễn Minh Thái",
+    "date": "2026-04-30T19:00:00.000Z",
+    "category": "Frontend",
+    "tags": ["React", "UI/UX", "Accessibility"],
+    "views": 1440,
+    "likes": 115,
+    "readingTime": 5,
+    "coverImage": "/covers/cover-5.svg",
+    "coverAlt": "Minh họa giao diện biểu mẫu nhiều bước kèm thanh tiến trình"
+  },
+  {
+    "id": "docker-co-ban-cho-sinh-vien",
+    "title": "Docker cho sinh viên: Chấm dứt câu nói 'Trên máy em vẫn chạy bình thường!'",
+    "excerpt": "Đóng gói ứng dụng cùng môi trường Node.js và cơ sở dữ liệu vào container để cả nhóm chạy giống hệt nhau chỉ với một lệnh.",
+    "content": [
+      "Trong các buổi bảo vệ đồ án hoặc làm việc nhóm, tình huống dở khóc dở cười nhất là code chạy tốt trên máy bạn này nhưng sang máy bạn kia lại lỗi phiên bản Node hoặc thiếu thư viện hệ thống.",
+      "Docker giải quyết vấn đề này bằng cách đóng gói mã nguồn cùng toàn bộ môi trường chạy vào một container độc lập. Dù bạn dùng Windows, macOS hay Linux, container vẫn vận hành đồng nhất.",
+      "Bạn chưa cần phải học những cấu hình phức tạp ngay lập tức. Chỉ cần bắt đầu với một Dockerfile gọn nhẹ cho frontend hoặc dùng Docker Compose để dựng nhanh PostgreSQL phục vụ học tập là đã tiết kiệm hàng giờ cài đặt.",
+      "Đây cũng là kỹ năng cộng điểm rất lớn khi bạn bước vào môi trường làm việc thực tế tại các công ty phần mềm."
+    ],
+    "author": "Phạm Quốc Bảo",
+    "date": "2026-04-12T08:30:00.000Z",
+    "category": "Công cụ & DevOps",
+    "tags": ["Docker", "Đồ án", "Quy trình"],
+    "views": 2040,
+    "likes": 176,
+    "readingTime": 6,
+    "coverImage": "/covers/cover-2.svg",
+    "coverAlt": "Minh họa đóng gói ứng dụng và cơ sở dữ liệu trong container Docker"
+  },
+  {
+    "id": "quan-ly-thoi-gian-cho-sinh-vien-it",
+    "title": "Cân bằng giữa bài tập trên lớp, dự án cá nhân và sức khỏe của dân code",
+    "excerpt": "Áp dụng kỹ thuật Pomodoro linh hoạt, ngủ đủ giấc trước khi debug và biết cách nói không với việc thức trắng đêm vô ích.",
+    "content": [
+      "Nhiều sinh viên IT có thói quen thức đến 2–3 giờ sáng để cố sửa một lỗi giao diện hoặc thuật toán. Thực tế, khi não bộ đã mệt mỏi, khả năng đọc hiểu thông báo lỗi giảm đi một nửa và bạn rất dễ tạo thêm lỗi mới.",
+      "Kinh nghiệm cá nhân của mình là đặt giới hạn cứng: nếu sau 45 phút tập trung vẫn chưa tìm ra hướng giải quyết, hãy đứng dậy đi lại, uống nước hoặc đi ngủ nếu đã khuya. Sáng hôm sau với đầu óc tỉnh táo, bạn thường nhìn ra nguyên nhân chỉ trong 5 phút.",
+      "Chia tuần học thành các khối thời gian rõ ràng cho môn học chính khóa, rèn thuật toán và xây dựng dự án cá nhân giúp bạn tiến bộ đều đặn mà không bị kiệt sức vào cuối kỳ.",
+      "Lập trình là một cuộc chạy marathon đường dài, giữ được niềm vui và sức khỏe tốt mới là lợi thế bền vững nhất."
+    ],
+    "author": "Trần Thảo Vy",
+    "date": "2026-03-25T21:00:00.000Z",
+    "category": "Kinh nghiệm học tập",
+    "tags": ["Sinh viên IT", "Kỹ năng mềm", "Tự học"],
+    "views": 1710,
+    "likes": 210,
+    "readingTime": 5,
+    "coverImage": "/covers/cover-4.svg",
+    "coverAlt": "Minh họa cân bằng thời gian học tập và phát triển dự án cá nhân"
+  }
+]
